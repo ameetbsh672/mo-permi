@@ -1,0 +1,1419 @@
+[
+ {
+  "id": "bend-right",
+  "group": "warning",
+  "name": {
+   "en": "Right bend",
+   "fr": "Virage à droite"
+  },
+  "meaning": {
+   "mfe": "Simin-la tourn adrwat. Ralanti avan virwaz-la.",
+   "fr": "La route tourne à droite. Ralentissez avant le virage.",
+   "en": "The road bends to the right. Slow down before the bend."
+  }
+ },
+ {
+  "id": "bend-left",
+  "group": "warning",
+  "name": {
+   "en": "Left bend",
+   "fr": "Virage à gauche"
+  },
+  "meaning": {
+   "mfe": "Simin-la tourn agos. Ralanti avan virwaz-la.",
+   "fr": "La route tourne à gauche. Ralentissez avant le virage.",
+   "en": "The road bends to the left. Slow down before the bend."
+  }
+ },
+ {
+  "id": "double-bend-left",
+  "group": "warning",
+  "name": {
+   "en": "Double bend, first to the left",
+   "fr": "Succession de virages, le premier à gauche"
+  },
+  "meaning": {
+   "mfe": "Ena de virwaz enn apre lot. Premie-la al agos.",
+   "fr": "Deux virages se suivent. Le premier est à gauche.",
+   "en": "Two bends follow each other. The first one goes left."
+  }
+ },
+ {
+  "id": "double-bend-right",
+  "group": "warning",
+  "name": {
+   "en": "Double bend, first to the right",
+   "fr": "Succession de virages, le premier à droite"
+  },
+  "meaning": {
+   "mfe": "Ena de virwaz enn apre lot. Premie-la al adrwat.",
+   "fr": "Deux virages se suivent. Le premier est à droite.",
+   "en": "Two bends follow each other. The first one goes right."
+  }
+ },
+ {
+  "id": "crossroads",
+  "group": "warning",
+  "name": {
+   "en": "Crossroads",
+   "fr": "Intersection"
+  },
+  "meaning": {
+   "mfe": "Enn lot simin travers to simin divan. Prepare pou bann masinn ki sorti dan de kote.",
+   "fr": "Une autre route croise la vôtre. Attendez-vous à des véhicules des deux côtés.",
+   "en": "Another road crosses yours ahead. Be ready for vehicles from both sides."
+  }
+ },
+ {
+  "id": "side-road-left",
+  "group": "warning",
+  "name": {
+   "en": "Side road on the left",
+   "fr": "Route latérale à gauche"
+  },
+  "meaning": {
+   "mfe": "Enn simin zwenn to simin par kote gos. Vey bann masinn ki pe sorti.",
+   "fr": "Une route rejoint la vôtre par la gauche. Surveillez les véhicules qui en sortent.",
+   "en": "A road joins yours from the left. Watch for vehicles coming out."
+  }
+ },
+ {
+  "id": "side-road-right",
+  "group": "warning",
+  "name": {
+   "en": "Side road on the right",
+   "fr": "Route latérale à droite"
+  },
+  "meaning": {
+   "mfe": "Enn simin zwenn to simin par kote drwat. Vey bann masinn ki pe sorti.",
+   "fr": "Une route rejoint la vôtre par la droite. Surveillez les véhicules qui en sortent.",
+   "en": "A road joins yours from the right. Watch for vehicles coming out."
+  }
+ },
+ {
+  "id": "oblique-left",
+  "group": "warning",
+  "name": {
+   "en": "Oblique side road on the left",
+   "fr": "Route oblique à gauche"
+  },
+  "meaning": {
+   "mfe": "Enn simin zwenn to simin an bie par kote gos.",
+   "fr": "Une route rejoint la vôtre en biais par la gauche.",
+   "en": "A road joins yours at an angle from the left."
+  }
+ },
+ {
+  "id": "oblique-right",
+  "group": "warning",
+  "name": {
+   "en": "Oblique side road on the right",
+   "fr": "Route oblique à droite"
+  },
+  "meaning": {
+   "mfe": "Enn simin zwenn to simin an bie par kote drwat.",
+   "fr": "Une route rejoint la vôtre en biais par la droite.",
+   "en": "A road joins yours at an angle from the right."
+  }
+ },
+ {
+  "id": "staggered",
+  "group": "warning",
+  "name": {
+   "en": "Staggered junction, first road on the left",
+   "fr": "Routes latérales successives, la première à gauche"
+  },
+  "meaning": {
+   "mfe": "Ena de simin lor kote enn apre lot. Premie-la lor kote gos.",
+   "fr": "Deux routes latérales se suivent. La première est à gauche.",
+   "en": "Two side roads follow each other. The first one is on the left."
+  }
+ },
+ {
+  "id": "crossing-ahead",
+  "group": "warning",
+  "name": {
+   "en": "Pedestrian crossing ahead",
+   "fr": "Passage pour piétons"
+  },
+  "meaning": {
+   "mfe": "Ena enn pasaz pieton divan. Ralanti ek prepare pou arete.",
+   "fr": "Il y a un passage pour piétons plus loin. Ralentissez et soyez prêt à vous arrêter.",
+   "en": "There is a pedestrian crossing ahead. Slow down and be ready to stop."
+  }
+ },
+ {
+  "id": "children",
+  "group": "warning",
+  "name": {
+   "en": "Children",
+   "fr": "Sortie d’école"
+  },
+  "meaning": {
+   "mfe": "Kapav ena zanfan pre ar simin ouswa lor simin, par exanp kot enn lekol. Ralanti.",
+   "fr": "Des enfants peuvent être près de la route ou dessus, par exemple près d’une école. Ralentissez.",
+   "en": "Children may be near or on the road, for example by a school. Slow down."
+  }
+ },
+ {
+  "id": "roadworks",
+  "group": "warning",
+  "name": {
+   "en": "Roadworks",
+   "fr": "Travaux"
+  },
+  "meaning": {
+   "mfe": "Dimounn pe travay lor simin divan. Ralanti ek swiv bann pano tanporer.",
+   "fr": "Des ouvriers travaillent sur la route. Ralentissez et suivez les panneaux temporaires.",
+   "en": "People are working on the road ahead. Slow down and follow the temporary signs."
+  }
+ },
+ {
+  "id": "narrow-both",
+  "group": "warning",
+  "name": {
+   "en": "Road narrows on both sides",
+   "fr": "Chaussée rétrécie"
+  },
+  "meaning": {
+   "mfe": "Simin-la vinn pli etrwa dan de kote. Ena mwins plas pou krwaz lezot.",
+   "fr": "La route se rétrécit des deux côtés. Il y a moins de place pour croiser.",
+   "en": "The road gets narrower on both sides. There is less room to pass oncoming traffic."
+  }
+ },
+ {
+  "id": "narrow-right",
+  "group": "warning",
+  "name": {
+   "en": "Road narrows on the right",
+   "fr": "Chaussée rétrécie par la droite"
+  },
+  "meaning": {
+   "mfe": "Simin-la vinn pli etrwa lor kote drwat.",
+   "fr": "La route se rétrécit du côté droit.",
+   "en": "The road gets narrower on the right side."
+  }
+ },
+ {
+  "id": "roundabout-ahead",
+  "group": "warning",
+  "name": {
+   "en": "Roundabout ahead",
+   "fr": "Rond-point"
+  },
+  "meaning": {
+   "mfe": "Ena enn ronpwin divan. Ralanti ek prepare pou les pase seki sorti adrwat.",
+   "fr": "Il y a un rond-point plus loin. Ralentissez et préparez-vous à céder le passage à droite.",
+   "en": "There is a roundabout ahead. Slow down and get ready to give way to traffic from the right."
+  }
+ },
+ {
+  "id": "two-way",
+  "group": "warning",
+  "name": {
+   "en": "Two-way traffic",
+   "fr": "Circulation dans les deux sens"
+  },
+  "meaning": {
+   "mfe": "Aster ena trafik dan de direksion lor sa simin-la. Res lor to gos.",
+   "fr": "La circulation se fait maintenant dans les deux sens. Tenez votre gauche.",
+   "en": "Traffic now moves in both directions on this road. Keep to the left."
+  }
+ },
+ {
+  "id": "two-way-across",
+  "group": "warning",
+  "name": {
+   "en": "Two-way traffic across a one-way road",
+   "fr": "Intersection avec une route à double sens"
+  },
+  "meaning": {
+   "mfe": "To pe al travers enn simin kot masinn vini dan de direksion.",
+   "fr": "Vous allez croiser une route où la circulation vient des deux sens.",
+   "en": "You are about to cross a road where traffic comes from both directions."
+  }
+ },
+ {
+  "id": "lights-ahead",
+  "group": "warning",
+  "name": {
+   "en": "Traffic lights ahead",
+   "fr": "Feux de signalisation"
+  },
+  "meaning": {
+   "mfe": "Ena lalimier trafik divan. Prepare pou arete.",
+   "fr": "Il y a des feux plus loin. Soyez prêt à vous arrêter.",
+   "en": "There are traffic lights ahead. Be ready to stop."
+  }
+ },
+ {
+  "id": "lane-closed",
+  "group": "warning",
+  "name": {
+   "en": "Right-hand lane closed",
+   "fr": "Voie de droite fermée"
+  },
+  "meaning": {
+   "mfe": "Lor enn simin sens inik avek de laliyn, laliyn drwat ferme divan. Pas lor laliyn gos avan ler.",
+   "fr": "Sur une route à sens unique à deux voies, la voie de droite est fermée. Passez à gauche à temps.",
+   "en": "On a one-way road with two lanes, the right lane is closed ahead. Move to the left lane in good time."
+  }
+ },
+ {
+  "id": "falling-rocks",
+  "group": "warning",
+  "name": {
+   "en": "Falling rocks",
+   "fr": "Chutes de pierres"
+  },
+  "meaning": {
+   "mfe": "Ros kapav tonbe ouswa deza lor simin.",
+   "fr": "Des pierres peuvent tomber ou être déjà sur la route.",
+   "en": "Rocks may fall or may already be on the road."
+  }
+ },
+ {
+  "id": "loose-gravel",
+  "group": "warning",
+  "name": {
+   "en": "Loose gravel",
+   "fr": "Projection de gravillons"
+  },
+  "meaning": {
+   "mfe": "Ena ti ros lor simin. Zot kapav vole ek fer twa glise. Ralanti.",
+   "fr": "Il y a des gravillons sur la route. Ils peuvent être projetés et vous faire déraper. Ralentissez.",
+   "en": "There are loose stones on the road. They can fly up and make you skid, so slow down."
+  }
+ },
+ {
+  "id": "uneven-road",
+  "group": "warning",
+  "name": {
+   "en": "Uneven road",
+   "fr": "Cassis ou dos d’âne"
+  },
+  "meaning": {
+   "mfe": "Simin-la ena boukou bos divan. Ralanti.",
+   "fr": "La chaussée est déformée plus loin. Ralentissez.",
+   "en": "The road surface is bumpy ahead. Slow down."
+  }
+ },
+ {
+  "id": "hump-bridge",
+  "group": "warning",
+  "name": {
+   "en": "Hump bridge",
+   "fr": "Pont à dos d’âne"
+  },
+  "meaning": {
+   "mfe": "Ena enn pon an bos divan. To kapav pa trouv seki lor lot kote.",
+   "fr": "Il y a un pont bombé plus loin. Vous ne verrez peut-être pas ce qui se trouve de l’autre côté.",
+   "en": "There is an arched bridge ahead. You may not see what is on the other side."
+  }
+ },
+ {
+  "id": "slippery",
+  "group": "warning",
+  "name": {
+   "en": "Slippery road",
+   "fr": "Chaussée glissante"
+  },
+  "meaning": {
+   "mfe": "Simin-la kapav glise. Ralanti ek evit frennen ouswa tourn volan sek.",
+   "fr": "La route peut être glissante. Ralentissez et évitez de freiner ou de tourner brusquement.",
+   "en": "The road may be slippery. Slow down and avoid sudden braking or steering."
+  }
+ },
+ {
+  "id": "descent",
+  "group": "warning",
+  "name": {
+   "en": "Dangerous descent",
+   "fr": "Descente dangereuse"
+  },
+  "meaning": {
+   "mfe": "Ena enn gran desant divan. Servi enn ti vites pou kontrol to vites.",
+   "fr": "Il y a une forte descente plus loin. Utilisez un petit rapport pour maîtriser votre vitesse.",
+   "en": "A steep downhill slope is ahead. Use a low gear to help control your speed."
+  }
+ },
+ {
+  "id": "ascent",
+  "group": "warning",
+  "name": {
+   "en": "Steep ascent",
+   "fr": "Montée raide"
+  },
+  "meaning": {
+   "mfe": "Ena enn gran monte divan. Sanz vites avan ler.",
+   "fr": "Il y a une forte montée plus loin. Rétrogradez à temps.",
+   "en": "A steep uphill slope is ahead. Change down in good time."
+  }
+ },
+ {
+  "id": "cyclists-ahead",
+  "group": "warning",
+  "name": {
+   "en": "Cyclists entering or crossing",
+   "fr": "Débouché de cyclistes"
+  },
+  "meaning": {
+   "mfe": "Bann siklis kapav rant lor simin ouswa traverse divan. Les zot plas.",
+   "fr": "Des cyclistes peuvent arriver sur la route ou la traverser. Laissez-leur de la place.",
+   "en": "Cyclists may join or cross the road ahead. Give them room."
+  }
+ },
+ {
+  "id": "crosswind",
+  "group": "warning",
+  "name": {
+   "en": "Crosswind",
+   "fr": "Vent latéral"
+  },
+  "meaning": {
+   "mfe": "Divan for kapav pous to masinn lor kote. Tini volan-la bien.",
+   "fr": "Un vent fort peut déporter votre véhicule. Tenez bien le volant.",
+   "en": "Strong wind may push your vehicle sideways. Hold the wheel firmly."
+  }
+ },
+ {
+  "id": "airfield",
+  "group": "warning",
+  "name": {
+   "en": "Airfield",
+   "fr": "Traversée d’une aire aérienne"
+  },
+  "meaning": {
+   "mfe": "Avion kapav vol ba pre ar simin. Pa les tapaz-la distrer twa.",
+   "fr": "Des avions peuvent voler bas près de la route. Ne vous laissez pas distraire par le bruit.",
+   "en": "Aircraft may fly low near the road. Do not let the sudden noise distract you."
+  }
+ },
+ {
+  "id": "level-gate",
+  "group": "warning",
+  "name": {
+   "en": "Level crossing with a gate or barrier",
+   "fr": "Passage à niveau avec barrière"
+  },
+  "meaning": {
+   "mfe": "Simin-la travers enn laliyn tren divan. Baryer-la ferme kan tren pe vini.",
+   "fr": "La route traverse une voie ferrée. Une barrière se ferme à l’approche d’un train.",
+   "en": "The road crosses a railway ahead. A gate or barrier closes when a train comes."
+  }
+ },
+ {
+  "id": "level-open",
+  "group": "warning",
+  "name": {
+   "en": "Level crossing without a gate or barrier",
+   "fr": "Passage à niveau sans barrière"
+  },
+  "meaning": {
+   "mfe": "Simin-la travers enn laliyn tren san baryer. Get dan de kote ek les tren pase.",
+   "fr": "La route traverse une voie ferrée sans barrière. Regardez des deux côtés et laissez passer les trains.",
+   "en": "The road crosses a railway and nothing closes it. Look both ways and give way to trains."
+  }
+ },
+ {
+  "id": "quay",
+  "group": "warning",
+  "name": {
+   "en": "Road leads to a quay or river bank",
+   "fr": "Débouché sur un quai ou une berge"
+  },
+  "meaning": {
+   "mfe": "Simin-la fini kot dilo. Ralanti ek prepare pou arete.",
+   "fr": "La route débouche sur l’eau. Ralentissez et soyez prêt à vous arrêter.",
+   "en": "The road ends at water. Slow down and be ready to stop."
+  }
+ },
+ {
+  "id": "cattle",
+  "group": "warning",
+  "name": {
+   "en": "Cattle crossing",
+   "fr": "Passage d’animaux domestiques"
+  },
+  "meaning": {
+   "mfe": "Bann zanimo lelvaz kapav lor simin. Ralanti ek prepare pou arete.",
+   "fr": "Des animaux d’élevage peuvent être sur la route. Ralentissez et soyez prêt à vous arrêter.",
+   "en": "Farm animals may be on the road. Slow down and be ready to stop."
+  }
+ },
+ {
+  "id": "wild-animals",
+  "group": "warning",
+  "name": {
+   "en": "Wild animals crossing",
+   "fr": "Passage d’animaux sauvages"
+  },
+  "meaning": {
+   "mfe": "Bann zanimo sovaz, kouma serf, kapav traverse. Ralanti.",
+   "fr": "Des animaux sauvages, comme des cerfs, peuvent traverser. Ralentissez.",
+   "en": "Wild animals such as deer may cross. Slow down."
+  }
+ },
+ {
+  "id": "danger",
+  "group": "warning",
+  "name": {
+   "en": "Other dangers",
+   "fr": "Autres dangers"
+  },
+  "meaning": {
+   "mfe": "Ena enn danze divan ki pena so prop pano. Ralanti ek get bien.",
+   "fr": "Il y a un danger qui n’a pas son propre panneau. Ralentissez et soyez attentif.",
+   "en": "There is a danger ahead that has no sign of its own. Slow down and look carefully."
+  }
+ },
+ {
+  "id": "hump",
+  "group": "warning",
+  "name": {
+   "en": "Road hump ahead",
+   "fr": "Ralentisseur"
+  },
+  "meaning": {
+   "mfe": "Ena enn bos lor simin divan. Ralanti.",
+   "fr": "Il y a un ralentisseur plus loin. Ralentissez.",
+   "en": "There is a raised hump across the road ahead. Slow down."
+  }
+ },
+ {
+  "id": "chevrons",
+  "group": "warning",
+  "name": {
+   "en": "Sharp change of direction",
+   "fr": "Déviation de la chaussée"
+  },
+  "meaning": {
+   "mfe": "Simin-la tourn sek dan direksion bann fles. Ralanti avan to ariv laba.",
+   "fr": "La route tourne brusquement dans le sens des flèches. Ralentissez avant d’y arriver.",
+   "en": "The road turns sharply the way the arrows point. Slow down before you reach it."
+  }
+ },
+ {
+  "id": "give-way",
+  "group": "priority",
+  "name": {
+   "en": "Give way",
+   "fr": "Cédez le passage"
+  },
+  "meaning": {
+   "mfe": "Kot laliyn-la, les bann masinn lor gran simin pase. To pa oblize arete si simin-la lib.",
+   "fr": "Cédez le passage, à la ligne, aux véhicules de la route principale. L’arrêt n’est pas obligatoire si la voie est libre.",
+   "en": "Give way at the line to traffic on the major road. You need not stop if it is clear."
+  }
+ },
+ {
+  "id": "stop",
+  "group": "priority",
+  "name": {
+   "en": "Stop",
+   "fr": "Arrêt obligatoire"
+  },
+  "meaning": {
+   "mfe": "Touzour aret kot laliyn-la, apre les bann masinn lor gran simin pase.",
+   "fr": "Arrêtez-vous toujours à la ligne, puis cédez le passage aux véhicules de la route principale.",
+   "en": "Always stop at the line, then give way to traffic on the major road."
+  }
+ },
+ {
+  "id": "oncoming-first",
+  "group": "priority",
+  "name": {
+   "en": "Oncoming traffic has priority",
+   "fr": "Cédez le passage à la circulation venant en sens inverse"
+  },
+  "meaning": {
+   "mfe": "Dan sa pasaz etrwa-la, to bizin les bann masinn anfas pas avan.",
+   "fr": "Sur ce passage étroit, laissez passer les véhicules venant en face.",
+   "en": "On this narrow section you must let oncoming vehicles go first."
+  }
+ },
+ {
+  "id": "priority-over",
+  "group": "priority",
+  "name": {
+   "en": "You have priority over oncoming traffic",
+   "fr": "Priorité sur les véhicules venant en sens inverse"
+  },
+  "meaning": {
+   "mfe": "Dan sa pasaz etrwa-la, twa ki pas avan. Me gete si bann masinn anfas pe les twa pase.",
+   "fr": "Sur ce passage étroit, vous passez en premier. Vérifiez quand même que l’on vous laisse passer.",
+   "en": "On this narrow section you go first, but check that oncoming drivers are giving way."
+  }
+ },
+ {
+  "id": "no-entry",
+  "group": "prohibitory",
+  "name": {
+   "en": "No entry",
+   "fr": "Sens interdit"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa rant dan sa simin-la depi sa kote-la.",
+   "fr": "Vous ne devez pas entrer dans cette route de ce côté.",
+   "en": "You must not enter this road from this side."
+  }
+ },
+ {
+  "id": "no-vehicles",
+  "group": "prohibitory",
+  "name": {
+   "en": "No vehicles in either direction",
+   "fr": "Circulation interdite dans les deux sens"
+  },
+  "meaning": {
+   "mfe": "Simin-la ferme pou bann masinn dan de direksion.",
+   "fr": "La route est fermée aux véhicules dans les deux sens.",
+   "en": "The road is closed to vehicles in both directions."
+  }
+ },
+ {
+  "id": "no-motor",
+  "group": "prohibitory",
+  "name": {
+   "en": "No motor vehicles except two-wheeled motorcycles",
+   "fr": "Accès interdit aux véhicules à moteur, sauf motocyclettes à deux roues"
+  },
+  "meaning": {
+   "mfe": "Loto, vann, kamion ek bis pa gagn drwa rantre. Motosiklet san sidekar gagn drwa.",
+   "fr": "Voitures, camionnettes, camions et autobus ne peuvent pas entrer. Les motos sans side-car le peuvent.",
+   "en": "Cars, vans, lorries and buses must not enter. Motorcycles without a sidecar may."
+  }
+ },
+ {
+  "id": "no-motorcycles",
+  "group": "prohibitory",
+  "name": {
+   "en": "No motorcycles",
+   "fr": "Accès interdit aux motocyclettes"
+  },
+  "meaning": {
+   "mfe": "Motosiklet pa gagn drwa rant dan sa simin-la.",
+   "fr": "Les motocyclettes ne peuvent pas entrer dans cette route.",
+   "en": "Motorcycles must not enter this road."
+  }
+ },
+ {
+  "id": "no-cycles",
+  "group": "prohibitory",
+  "name": {
+   "en": "No cycles",
+   "fr": "Accès interdit aux bicyclettes"
+  },
+  "meaning": {
+   "mfe": "Bisiklet pa gagn drwa rant dan sa simin-la.",
+   "fr": "Les bicyclettes ne peuvent pas entrer dans cette route.",
+   "en": "Bicycles must not enter this road."
+  }
+ },
+ {
+  "id": "no-mopeds",
+  "group": "prohibitory",
+  "name": {
+   "en": "No autocycles",
+   "fr": "Accès interdit aux cyclomoteurs"
+  },
+  "meaning": {
+   "mfe": "Mobilet pa gagn drwa rant dan sa simin-la.",
+   "fr": "Les cyclomoteurs ne peuvent pas entrer dans cette route.",
+   "en": "Autocycles must not enter this road."
+  }
+ },
+ {
+  "id": "no-goods",
+  "group": "prohibitory",
+  "name": {
+   "en": "No goods vehicles",
+   "fr": "Accès interdit aux véhicules de transport de marchandises"
+  },
+  "meaning": {
+   "mfe": "Bann masinn ki sarye marsandiz pa gagn drwa rantre.",
+   "fr": "Les véhicules de transport de marchandises ne peuvent pas entrer.",
+   "en": "Vehicles that carry goods must not enter this road."
+  }
+ },
+ {
+  "id": "no-pedestrians",
+  "group": "prohibitory",
+  "name": {
+   "en": "No pedestrians",
+   "fr": "Accès interdit aux piétons"
+  },
+  "meaning": {
+   "mfe": "Dimounn apie pa gagn drwa pas lor sa simin-la.",
+   "fr": "Les piétons ne peuvent pas utiliser cette route.",
+   "en": "People on foot must not use this road."
+  }
+ },
+ {
+  "id": "no-tractors",
+  "group": "prohibitory",
+  "name": {
+   "en": "No agricultural vehicles",
+   "fr": "Accès interdit aux véhicules agricoles à moteur"
+  },
+  "meaning": {
+   "mfe": "Trakter ek lezot masinn lagrikiltir pa gagn drwa rantre.",
+   "fr": "Les tracteurs et autres véhicules agricoles ne peuvent pas entrer.",
+   "en": "Tractors and other farm vehicles must not enter."
+  }
+ },
+ {
+  "id": "no-buses",
+  "group": "prohibitory",
+  "name": {
+   "en": "No buses or coaches",
+   "fr": "Accès interdit aux véhicules de transport en commun"
+  },
+  "meaning": {
+   "mfe": "Bis pa gagn drwa rant dan sa simin-la.",
+   "fr": "Les autobus et autocars ne peuvent pas entrer dans cette route.",
+   "en": "Buses and coaches must not enter this road."
+  }
+ },
+ {
+  "id": "max-width",
+  "group": "prohibitory",
+  "name": {
+   "en": "Width limit",
+   "fr": "Limitation de largeur"
+  },
+  "meaning": {
+   "mfe": "Bann masinn pli larz ki sif lor pano-la pa gagn drwa rantre. Isi, 2 met.",
+   "fr": "Les véhicules plus larges que le chiffre indiqué ne peuvent pas entrer. Ici, 2 mètres.",
+   "en": "Vehicles wider than the figure shown must not enter. Here it is 2 metres."
+  }
+ },
+ {
+  "id": "max-height",
+  "group": "prohibitory",
+  "name": {
+   "en": "Height limit",
+   "fr": "Limitation de hauteur"
+  },
+  "meaning": {
+   "mfe": "Bann masinn pli ot ki sif lor pano-la pa gagn drwa rantre. Isi, 3.5 met.",
+   "fr": "Les véhicules plus hauts que le chiffre indiqué ne peuvent pas entrer. Ici, 3,5 mètres.",
+   "en": "Vehicles taller than the figure shown must not enter. Here it is 3.5 metres."
+  }
+ },
+ {
+  "id": "max-axle",
+  "group": "prohibitory",
+  "name": {
+   "en": "Axle weight limit",
+   "fr": "Limitation de poids par essieu"
+  },
+  "meaning": {
+   "mfe": "Pa gagn drwa rantre si pwa lor enn lesie depas sif-la. Isi, 2 tonn.",
+   "fr": "Accès interdit si le poids sur un essieu dépasse le chiffre indiqué. Ici, 2 tonnes.",
+   "en": "No entry if the weight on one axle is above the figure shown. Here it is 2 tonnes."
+  }
+ },
+ {
+  "id": "max-length",
+  "group": "prohibitory",
+  "name": {
+   "en": "Length limit",
+   "fr": "Limitation de longueur"
+  },
+  "meaning": {
+   "mfe": "Bann masinn pli long ki sif lor pano-la pa gagn drwa rantre. Isi, 10 met.",
+   "fr": "Les véhicules plus longs que le chiffre indiqué ne peuvent pas entrer. Ici, 10 mètres.",
+   "en": "Vehicles longer than the figure shown must not enter. Here it is 10 metres."
+  }
+ },
+ {
+  "id": "no-carts",
+  "group": "prohibitory",
+  "name": {
+   "en": "No handcarts",
+   "fr": "Accès interdit aux charrettes à bras"
+  },
+  "meaning": {
+   "mfe": "Saret ki dimounn pouse pa gagn drwa rantre.",
+   "fr": "Les charrettes à bras ne peuvent pas entrer.",
+   "en": "People pushing handcarts must not enter."
+  }
+ },
+ {
+  "id": "no-left",
+  "group": "prohibitory",
+  "name": {
+   "en": "No left turn",
+   "fr": "Interdiction de tourner à gauche"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa tourn agos dan prosin krwaze.",
+   "fr": "Vous ne devez pas tourner à gauche à la prochaine intersection.",
+   "en": "You must not turn left at the next junction."
+  }
+ },
+ {
+  "id": "no-right",
+  "group": "prohibitory",
+  "name": {
+   "en": "No right turn",
+   "fr": "Interdiction de tourner à droite"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa tourn adrwat dan prosin krwaze.",
+   "fr": "Vous ne devez pas tourner à droite à la prochaine intersection.",
+   "en": "You must not turn right at the next junction."
+  }
+ },
+ {
+  "id": "no-u-turn",
+  "group": "prohibitory",
+  "name": {
+   "en": "No U-turns",
+   "fr": "Interdiction de faire demi-tour"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa fer demi-tour.",
+   "fr": "Vous ne devez pas faire demi-tour.",
+   "en": "You must not turn round to go back the way you came."
+  }
+ },
+ {
+  "id": "no-overtaking",
+  "group": "prohibitory",
+  "name": {
+   "en": "No overtaking",
+   "fr": "Interdiction de dépasser"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa depas lezot masinn isi.",
+   "fr": "Vous ne devez pas dépasser d’autres véhicules à moteur ici.",
+   "en": "You must not overtake other motor vehicles here."
+  }
+ },
+ {
+  "id": "no-overtaking-goods",
+  "group": "prohibitory",
+  "name": {
+   "en": "No overtaking by goods vehicles over 3.5 tonnes",
+   "fr": "Interdiction de dépasser pour les véhicules de marchandises de plus de 3,5 tonnes"
+  },
+  "meaning": {
+   "mfe": "Bann masinn marsandiz ki depas 3.5 tonn pa gagn drwa depase. Lezot masinn gagn drwa.",
+   "fr": "Les véhicules de marchandises de plus de 3,5 tonnes ne peuvent pas dépasser. Les autres le peuvent.",
+   "en": "Goods vehicles over 3.5 tonnes must not overtake. Other vehicles may."
+  }
+ },
+ {
+  "id": "max-speed",
+  "group": "prohibitory",
+  "name": {
+   "en": "Maximum speed limit",
+   "fr": "Limitation de vitesse"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa roul pli vit ki sif lor pano-la, an km/h.",
+   "fr": "Vous ne devez pas dépasser la vitesse indiquée, en km/h.",
+   "en": "You must not go faster than the figure shown, in km/h."
+  }
+ },
+ {
+  "id": "no-horn",
+  "group": "prohibitory",
+  "name": {
+   "en": "No horns",
+   "fr": "Signaux sonores interdits"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa klaksone isi.",
+   "fr": "Vous ne devez pas klaxonner ici.",
+   "en": "You must not sound your horn here."
+  }
+ },
+ {
+  "id": "stop-check",
+  "group": "prohibitory",
+  "name": {
+   "en": "No passing without stopping",
+   "fr": "Interdiction de passer sans s’arrêter"
+  },
+  "meaning": {
+   "mfe": "To bizin aret isi avan to kontigne.",
+   "fr": "Vous devez vous arrêter ici avant de continuer.",
+   "en": "You must stop here before going on."
+  }
+ },
+ {
+  "id": "stop-police",
+  "group": "prohibitory",
+  "name": {
+   "en": "Stop: police check",
+   "fr": "Arrêt obligatoire : contrôle de police"
+  },
+  "meaning": {
+   "mfe": "To bizin aret kot sa kontrol lapolis-la avan to kontigne.",
+   "fr": "Vous devez vous arrêter à ce contrôle de police avant de continuer.",
+   "en": "You must stop at this police check before going on."
+  }
+ },
+ {
+  "id": "stop-children",
+  "group": "prohibitory",
+  "name": {
+   "en": "Stop: children crossing",
+   "fr": "Arrêt obligatoire : enfants"
+  },
+  "meaning": {
+   "mfe": "To bizin arete pou les bann zanfan traverse.",
+   "fr": "Vous devez vous arrêter pour laisser traverser les enfants.",
+   "en": "You must stop so that children can cross."
+  }
+ },
+ {
+  "id": "stop-customs",
+  "group": "prohibitory",
+  "name": {
+   "en": "Stop: customs check",
+   "fr": "Arrêt obligatoire : douane"
+  },
+  "meaning": {
+   "mfe": "To bizin aret kot sa kontrol ladwann-la avan to kontigne.",
+   "fr": "Vous devez vous arrêter à ce contrôle de douane avant de continuer.",
+   "en": "You must stop at this customs check before going on."
+  }
+ },
+ {
+  "id": "end-prohibitions",
+  "group": "prohibitory",
+  "name": {
+   "en": "End of prohibitions",
+   "fr": "Fin de toutes les interdictions"
+  },
+  "meaning": {
+   "mfe": "Bann interdiksion ki pano avan ti montre fini isi. Bann regleman normal kontigne.",
+   "fr": "Les interdictions annoncées plus tôt prennent fin ici. Les règles normales restent valables.",
+   "en": "The restrictions shown by earlier signs end here. Normal road rules still apply."
+  }
+ },
+ {
+  "id": "no-parking",
+  "group": "prohibitory",
+  "name": {
+   "en": "No parking",
+   "fr": "Stationnement interdit"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa parke isi.",
+   "fr": "Vous ne devez pas stationner ici.",
+   "en": "You must not park here."
+  }
+ },
+ {
+  "id": "no-stopping",
+  "group": "prohibitory",
+  "name": {
+   "en": "No parking and no standing",
+   "fr": "Arrêt et stationnement interdits"
+  },
+  "meaning": {
+   "mfe": "To pa gagn drwa parke ni arete isi, mem pou enn ti moman.",
+   "fr": "Vous ne devez ni stationner ni vous arrêter ici, même un court moment.",
+   "en": "You must not park or stand here, even for a short time."
+  }
+ },
+ {
+  "id": "board-stop",
+  "group": "prohibitory",
+  "name": {
+   "en": "Road closed for now: stop",
+   "fr": "Route fermée temporairement : arrêtez"
+  },
+  "meaning": {
+   "mfe": "Enn travayer tini sa pano-la pou aret to kote simin. Atann ziska li sanz lor GO.",
+   "fr": "Un ouvrier tient ce panneau pour arrêter votre côté. Attendez qu’il passe à GO.",
+   "en": "A worker holds this board to stop your side of the road. Wait until it changes to GO."
+  }
+ },
+ {
+  "id": "board-go",
+  "group": "prohibitory",
+  "name": {
+   "en": "Temporary control: go",
+   "fr": "Circulation manuelle : passez"
+  },
+  "meaning": {
+   "mfe": "To kote simin kapav pase. Roul dousma kot travay-la.",
+   "fr": "Votre côté peut passer. Roulez lentement le long des travaux.",
+   "en": "Your side of the road may go. Drive slowly past the works."
+  }
+ },
+ {
+  "id": "turn-left",
+  "group": "mandatory",
+  "name": {
+   "en": "Turn left",
+   "fr": "Tournez à gauche"
+  },
+  "meaning": {
+   "mfe": "To bizin al agos.",
+   "fr": "Vous devez aller à gauche.",
+   "en": "You must go left."
+  }
+ },
+ {
+  "id": "ahead-only",
+  "group": "mandatory",
+  "name": {
+   "en": "Ahead only",
+   "fr": "Tout droit"
+  },
+  "meaning": {
+   "mfe": "To bizin al tou drwat. Pa gagn drwa tourne.",
+   "fr": "Vous devez aller tout droit. Il est interdit de tourner.",
+   "en": "You must go straight ahead. Turning is not allowed."
+  }
+ },
+ {
+  "id": "right-ahead",
+  "group": "mandatory",
+  "name": {
+   "en": "Turn right ahead",
+   "fr": "Tournez à droite plus loin"
+  },
+  "meaning": {
+   "mfe": "To bizin tourn adrwat inpe pli lwin.",
+   "fr": "Vous devez tourner à droite un peu plus loin.",
+   "en": "You must turn right a little further on."
+  }
+ },
+ {
+  "id": "ahead-or-right",
+  "group": "mandatory",
+  "name": {
+   "en": "Ahead or right only",
+   "fr": "Tout droit ou à droite"
+  },
+  "meaning": {
+   "mfe": "To kapav al tou drwat ouswa tourn adrwat. To pa gagn drwa tourn agos.",
+   "fr": "Vous pouvez aller tout droit ou tourner à droite. Vous ne devez pas tourner à gauche.",
+   "en": "You may go straight ahead or turn right. You must not turn left."
+  }
+ },
+ {
+  "id": "keep-left",
+  "group": "mandatory",
+  "name": {
+   "en": "Keep left",
+   "fr": "Contournement par la gauche"
+  },
+  "meaning": {
+   "mfe": "Pas lor kote gos pano-la ouswa lobstak-la.",
+   "fr": "Passez à gauche du panneau ou de l’obstacle.",
+   "en": "Pass to the left of the sign or obstacle."
+  }
+ },
+ {
+  "id": "keep-right",
+  "group": "mandatory",
+  "name": {
+   "en": "Keep right",
+   "fr": "Contournement par la droite"
+  },
+  "meaning": {
+   "mfe": "Pas lor kote drwat pano-la ouswa lobstak-la.",
+   "fr": "Passez à droite du panneau ou de l’obstacle.",
+   "en": "Pass to the right of the sign or obstacle."
+  }
+ },
+ {
+  "id": "either-side",
+  "group": "mandatory",
+  "name": {
+   "en": "Pass either side",
+   "fr": "Passez à gauche ou à droite"
+  },
+  "meaning": {
+   "mfe": "To kapav pas agos ouswa adrwat lobstak-la.",
+   "fr": "Vous pouvez passer à gauche ou à droite de l’obstacle.",
+   "en": "You may pass the obstacle on the left or on the right."
+  }
+ },
+ {
+  "id": "roundabout",
+  "group": "mandatory",
+  "name": {
+   "en": "Roundabout",
+   "fr": "Sens giratoire obligatoire"
+  },
+  "meaning": {
+   "mfe": "Tourn dan ronpwin-la dan sans bann fles, parey kouma zegwi enn mont.",
+   "fr": "Contournez le rond-point dans le sens des flèches, celui des aiguilles d’une montre.",
+   "en": "Go round the roundabout clockwise, following the arrows."
+  }
+ },
+ {
+  "id": "cycle-route",
+  "group": "mandatory",
+  "name": {
+   "en": "Route for cycles",
+   "fr": "Piste cyclable obligatoire"
+  },
+  "meaning": {
+   "mfe": "Bann siklis bizin servi sa pis-la. Lezot masinn pa bizin rantre.",
+   "fr": "Les cyclistes doivent utiliser cette piste. Les autres véhicules doivent l’éviter.",
+   "en": "Cyclists must use this track. Other vehicles must keep off it."
+  }
+ },
+ {
+  "id": "bus-route",
+  "group": "mandatory",
+  "name": {
+   "en": "Route for buses",
+   "fr": "Voie réservée aux autobus"
+  },
+  "meaning": {
+   "mfe": "Sa laliyn ouswa simin-la rezerve pou bis.",
+   "fr": "Cette voie est réservée aux autobus.",
+   "en": "This lane or road is for buses."
+  }
+ },
+ {
+  "id": "footpath",
+  "group": "mandatory",
+  "name": {
+   "en": "Path for pedestrians",
+   "fr": "Chemin obligatoire pour piétons"
+  },
+  "meaning": {
+   "mfe": "Sa simin-la pou dimounn apie. Pa roul lor la.",
+   "fr": "Ce chemin est réservé aux piétons. N’y roulez pas.",
+   "en": "This path is for people on foot. Do not drive or ride on it."
+  }
+ },
+ {
+  "id": "min-speed",
+  "group": "mandatory",
+  "name": {
+   "en": "Minimum speed",
+   "fr": "Vitesse minimale obligatoire"
+  },
+  "meaning": {
+   "mfe": "Roul omwin sa vites-la, an km/h, si pena danze. Isi, 30 km/h.",
+   "fr": "Roulez au moins à cette vitesse, en km/h, si c’est possible sans danger. Ici, 30 km/h.",
+   "en": "Drive at least this fast, in km/h, if it is safe. Here it is 30 km/h."
+  }
+ },
+ {
+  "id": "end-min-speed",
+  "group": "mandatory",
+  "name": {
+   "en": "End of minimum speed",
+   "fr": "Fin de vitesse minimale obligatoire"
+  },
+  "meaning": {
+   "mfe": "Vites minimem-la nepli aplike.",
+   "fr": "La vitesse minimale ne s’applique plus.",
+   "en": "The minimum speed no longer applies."
+  }
+ },
+ {
+  "id": "dead-end-ahead",
+  "group": "information",
+  "name": {
+   "en": "No through road on this side",
+   "fr": "Route sans issue de ce côté"
+  },
+  "meaning": {
+   "mfe": "Simin lor kote ki ena rouz-la pena sorti.",
+   "fr": "La route latérale marquée en rouge est sans issue.",
+   "en": "The side road shown in red has no way out."
+  }
+ },
+ {
+  "id": "dead-end",
+  "group": "information",
+  "name": {
+   "en": "No through road",
+   "fr": "Chemin sans issue"
+  },
+  "meaning": {
+   "mfe": "Sa simin-la pena sorti dan lot bout.",
+   "fr": "Cette route n’a pas de sortie à l’autre bout.",
+   "en": "This road has no way out at the other end."
+  }
+ },
+ {
+  "id": "hospital",
+  "group": "information",
+  "name": {
+   "en": "Hospital",
+   "fr": "Hôpital"
+  },
+  "meaning": {
+   "mfe": "Ena enn lopital pre isi. Roul san tapaz ek pa klaksonn san rezon.",
+   "fr": "Il y a un hôpital à proximité. Roulez sans bruit et ne klaxonnez pas inutilement.",
+   "en": "There is a hospital nearby. Drive quietly and do not use your horn without need."
+  }
+ },
+ {
+  "id": "crossing",
+  "group": "information",
+  "name": {
+   "en": "Pedestrian crossing",
+   "fr": "Passage pour piétons"
+  },
+  "meaning": {
+   "mfe": "Pasaz pieton-la isi mem. Les dimounn traverse.",
+   "fr": "Le passage pour piétons est ici. Laissez passer les piétons.",
+   "en": "The pedestrian crossing is here. Let people cross."
+  }
+ },
+ {
+  "id": "motorway-start",
+  "group": "information",
+  "name": {
+   "en": "Start of motorway",
+   "fr": "Début d’autoroute"
+  },
+  "meaning": {
+   "mfe": "To pe rant lor lotorout. Bann regleman lotorout aplike depi isi.",
+   "fr": "Vous entrez sur une autoroute. Les règles de l’autoroute s’appliquent à partir d’ici.",
+   "en": "You are joining a motorway. Motorway rules apply from here."
+  }
+ },
+ {
+  "id": "motorway-end",
+  "group": "information",
+  "name": {
+   "en": "End of motorway",
+   "fr": "Fin d’autoroute"
+  },
+  "meaning": {
+   "mfe": "Lotorout-la fini isi. Limit vites prosin simin-la ki aplike.",
+   "fr": "L’autoroute se termine ici. Les limites de vitesse de la route suivante s’appliquent.",
+   "en": "The motorway ends here. The normal speed limits for the next road apply."
+  }
+ },
+ {
+  "id": "one-way",
+  "group": "information",
+  "name": {
+   "en": "One-way road",
+   "fr": "Circulation à sens unique"
+  },
+  "meaning": {
+   "mfe": "Tou masinn lor sa simin-la al dan direksion fles-la.",
+   "fr": "Tous les véhicules de cette route vont dans le sens de la flèche.",
+   "en": "All traffic on this road goes the way the arrow points."
+  }
+ },
+ {
+  "id": "one-way-side",
+  "group": "information",
+  "name": {
+   "en": "One-way road, in the direction of the arrow",
+   "fr": "Sens unique, dans la direction de la flèche"
+  },
+  "meaning": {
+   "mfe": "Simin ki to pe zwenn-la sens inik. Bann masinn al dan direksion fles-la.",
+   "fr": "La route que vous rejoignez est à sens unique, dans la direction de la flèche.",
+   "en": "The road you are meeting is one-way. Traffic goes the way the arrow points."
+  }
+ },
+ {
+  "id": "sign-in",
+  "group": "information",
+  "name": {
+   "en": "In",
+   "fr": "Entrée"
+  },
+  "meaning": {
+   "mfe": "Isi lantre-la.",
+   "fr": "C’est l’entrée.",
+   "en": "This is the way in."
+  }
+ },
+ {
+  "id": "sign-out",
+  "group": "information",
+  "name": {
+   "en": "Out",
+   "fr": "Sortie"
+  },
+  "meaning": {
+   "mfe": "Isi sorti-la.",
+   "fr": "C’est la sortie.",
+   "en": "This is the way out."
+  }
+ },
+ {
+  "id": "sign-no-exit",
+  "group": "information",
+  "name": {
+   "en": "No exit",
+   "fr": "Pas de sortie"
+  },
+  "meaning": {
+   "mfe": "To pa kapav sorti par isi.",
+   "fr": "Vous ne pouvez pas sortir par ici.",
+   "en": "You cannot leave this way."
+  }
+ },
+ {
+  "id": "sign-no-entry",
+  "group": "information",
+  "name": {
+   "en": "No entry to this area",
+   "fr": "Pas d’entrée"
+  },
+  "meaning": {
+   "mfe": "To pa kapav rantre par isi.",
+   "fr": "Vous ne pouvez pas entrer par ici.",
+   "en": "You cannot go in this way."
+  }
+ },
+ {
+  "id": "hump-here",
+  "group": "information",
+  "name": {
+   "en": "Road hump here",
+   "fr": "Dos d’âne"
+  },
+  "meaning": {
+   "mfe": "Bos-la isi mem. Pas lor la dousma.",
+   "fr": "Le ralentisseur se trouve ici. Franchissez-le lentement.",
+   "en": "The road hump is at this point. Cross it slowly."
+  }
+ },
+ {
+  "id": "dual-carriageway",
+  "group": "information",
+  "name": {
+   "en": "Dual carriageway",
+   "fr": "Route à chaussées séparées"
+  },
+  "meaning": {
+   "mfe": "Enn separasion dan milie separ de direksion trafik-la.",
+   "fr": "Un terre-plein sépare les deux sens de circulation.",
+   "en": "A strip in the middle separates the two directions of traffic."
+  }
+ },
+ {
+  "id": "parking",
+  "group": "information",
+  "name": {
+   "en": "Parking zone",
+   "fr": "Zone de stationnement"
+  },
+  "meaning": {
+   "mfe": "To kapav parke isi. Gete si bizin enn koupon parking.",
+   "fr": "Vous pouvez stationner ici. Vérifiez s’il faut un coupon.",
+   "en": "You may park here. Check whether you need a parking coupon."
+  }
+ },
+ {
+  "id": "direction",
+  "group": "information",
+  "name": {
+   "en": "Direction sign on a main road",
+   "fr": "Panneau de direction sur une route principale"
+  },
+  "meaning": {
+   "mfe": "Bann pano ver montre kot bann gran simin ale.",
+   "fr": "Les panneaux verts indiquent où mènent les routes principales.",
+   "en": "Green signs show where the main roads lead."
+  }
+ },
+ {
+  "id": "edge-line",
+  "group": "marking",
+  "name": {
+   "en": "Edge line",
+   "fr": "Ligne de rive"
+  },
+  "meaning": {
+   "mfe": "Sa laliyn-la mark bor simin kot masinn roule.",
+   "fr": "Cette ligne marque le bord de la chaussée.",
+   "en": "This line marks the edge of the part of the road used by traffic."
+  }
+ },
+ {
+  "id": "centre-line",
+  "group": "marking",
+  "name": {
+   "en": "Centre line",
+   "fr": "Ligne médiane"
+  },
+  "meaning": {
+   "mfe": "Bann ti tre avek gran lespas separ de direksion. Res lor kote gos laliyn-la.",
+   "fr": "De courts tirets espacés séparent les deux sens. Restez à gauche de la ligne.",
+   "en": "Short dashes with long gaps separate the two directions. Keep to the left of the line."
+  }
+ },
+ {
+  "id": "hazard-line",
+  "group": "marking",
+  "name": {
+   "en": "Hazard warning line",
+   "fr": "Ligne d’avertissement de danger"
+  },
+  "meaning": {
+   "mfe": "Bann long tre avek ti lespas averti ki ena danze. Depas laliyn-la zis si to trouv simin-la bien lib divan.",
+   "fr": "De longs tirets rapprochés annoncent un danger. Ne franchissez la ligne que si la route est bien dégagée.",
+   "en": "Long dashes with short gaps warn of a danger. Cross only if you can see that the road is clear well ahead."
+  }
+ },
+ {
+  "id": "double-line",
+  "group": "marking",
+  "name": {
+   "en": "Double line, solid and broken",
+   "fr": "Ligne double, continue et discontinue"
+  },
+  "meaning": {
+   "mfe": "Si laliyn plin-la lor to kote, pa travers li. Si laliyn koupe-la lor to kote, to kapav traverse kan pena danze.",
+   "fr": "Si la ligne continue est de votre côté, ne la franchissez pas. Si c’est la ligne discontinue, vous pouvez la franchir sans danger.",
+   "en": "If the solid line is on your side, do not cross it. If the broken line is on your side, you may cross when it is safe."
+  }
+ },
+ {
+  "id": "yellow-single",
+  "group": "marking",
+  "name": {
+   "en": "Single yellow line",
+   "fr": "Ligne jaune simple"
+  },
+  "meaning": {
+   "mfe": "Pa gagn drwa parke lor sa laliyn-la.",
+   "fr": "Il est interdit de stationner sur cette ligne.",
+   "en": "Parking is not allowed on this line."
+  }
+ },
+ {
+  "id": "yellow-double",
+  "group": "marking",
+  "name": {
+   "en": "Double yellow line",
+   "fr": "Double ligne jaune"
+  },
+  "meaning": {
+   "mfe": "Pa gagn drwa parke lor sa bann laliyn-la.",
+   "fr": "Il est interdit de stationner sur ces lignes.",
+   "en": "Parking is not allowed on these lines."
+  }
+ },
+ {
+  "id": "yellow-box",
+  "group": "marking",
+  "name": {
+   "en": "Yellow box",
+   "fr": "Carrefour quadrillé"
+  },
+  "meaning": {
+   "mfe": "Pa rant dan karo zonn-la si to sorti pa lib.",
+   "fr": "N’entrez pas dans le quadrillage si votre sortie n’est pas libre.",
+   "en": "Do not enter the box unless your way out is clear."
+  }
+ }
+]

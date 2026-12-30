@@ -1,56 +1,49 @@
-# Welcome to your Expo app 👋
+# Mo Permi
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Offline trainer for the driving theory test in Mauritius. 229 original questions and 109 signs.
 
-## Get started
+- `npx expo start --go --lan` runs it in Expo Go (SDK 58)
+- `npm test` checks the scoring, progress, backup and question files
+- `npm run typecheck` and `npm run lint`
 
-1. Install dependencies
+`src/lib/quiz.ts` holds all the rules and the saved data shape. Questions are in `src/content/questions.json`, sign meanings in `signs.json` and the drawings in `sign-art.ts`. To change a question, edit the JSON, update its `checked` date and run the tests.
 
-   ```bash
-   npm install
-   ```
+<!-- screenshots:start -->
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/learn.png" width="240" alt="Progress by topic"><br>Progress by topic</td>
+    <td align="center" valign="top"><img src="docs/screenshots/practice.png" width="240" alt="Practice, ten at a time"><br>Practice, ten at a time</td>
+    <td align="center" valign="top"><img src="docs/screenshots/mock.png" width="240" alt="A mock test"><br>A mock test</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/result.png" width="240" alt="Every mistake explained"><br>Every mistake explained</td>
+    <td align="center" valign="top"><img src="docs/screenshots/signs.png" width="240" alt="The signs, by group"><br>The signs, by group</td>
+    <td align="center" valign="top"><img src="docs/screenshots/sign.png" width="240" alt="What each sign means"><br>What each sign means</td>
+  </tr>
+</table>
 
-2. Start the app
+<sub>Rendered in a browser. System controls look different on a phone.</sub>
+<!-- screenshots:end -->
 
-   ```bash
-   npx expo start
-   ```
+## How open questions were settled
 
-In the output, you'll find options to open the app in a
+- **Time limit:** the police do not publish one. The 40-minute timer is optional and is our own choice.
+- **Options:** three per question, shuffled each time. The real number was not confirmed.
+- **Practice questions in a mock** do not count for the score or for progress.
+- **Timer running out** closes the test. Unanswered questions count as wrong in the score only.
+- **Unfinished tests** can be resumed for 24 hours from the start.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Sources
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Read: Road Traffic Act 1962 (consolidated), its 2025 and 2026 amendment Acts, Construction and Use of Vehicles Regulations 2010, the police speed table and test page, and the Road Safety Unit traffic signs guide.
 
-## Get a fresh project
+Not read in full, although some questions cite them: Road Traffic Regulations 1954, Pedestrian Crossings Regulations 2002, Motorways Regulations 1964, High Visibility Clothing Regulations 2013, and the Driving and Parking Directions Order 1951. The Traffic Signs Regulations 1990 were not read either: the sign questions rely on the guide. Check these first.
 
-When you're ready, run:
+The start dates of the points system and the 2026 changes come from press reports.
 
-```bash
-npm run reset-project
-```
+## Before a release build
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Have a driving instructor review every question. Ask about the time limit, the number of options and who must take the test.
+- The police list hand signals as a test topic. No Mauritian source was found, so there are no questions on them.
+- Have a fluent speaker check the Kreol in `src/lib/i18n.ts` and the two JSON files.
+- `app.json` blocks the `INTERNET` permission. A development build needs it to reach Metro, so remove that line for one.
